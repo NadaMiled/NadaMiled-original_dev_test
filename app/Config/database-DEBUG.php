@@ -8,9 +8,9 @@ ini_set('log_errors', 'true');
 //////////// Your configs ///////////////   
 /////////////////////////////////////////
 
-$DATABASE     = 'yourdatabasename';
-$USERNAME     = 'yourusername';
-$PASSWORD     = 'yourpassword';
+$DATABASE     = 'succès-scolaire';
+$USERNAME     = 'root';
+$PASSWORD     = '';
 
 $use_MYSQLI = TRUE;
 $use_PDO = FALSE;

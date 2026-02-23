@@ -24,6 +24,13 @@
 			<li class="menu-toggle">
 				<button onclick="toggleMenu();">&#9776;</button>
 			</li>
+			
+			<?php if (isset($logged_user)): ?>
+				<li class="menu-item hidden">
+					<a href="/admin/ressources">Dashboard</a>
+				</li>
+			<?php endif; ?>
+
 			<li class="menu-item hidden"><a href="/">Accueil</a></li>
 
             <?php if (isset($logged_user)) { ?> 

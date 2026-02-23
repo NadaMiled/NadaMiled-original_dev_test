@@ -33,7 +33,18 @@ class Home extends BaseController
 
 		$model = new RessourcesModel();
 
-        $data['ressources'] = $model->getRessources();
+        #$data['ressources'] = $model->getRessources();
+		$filters = [
+			'q' => $this->request->getGet('q'),
+			'type' => $this->request->getGet('type'),
+			'is_free' => $this->request->getGet('is_free'),
+			'min_rating' => $this->request->getGet('min_rating'),
+		];
+		
+		$data['filters'] = $filters;
+		$data['ressources'] = $model->searchRessources($filters);
+
+		
 
 		$header_params = $this->get_params_for_header();
 		$footer_params = $this->get_params_for_footer();

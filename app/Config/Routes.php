@@ -35,6 +35,15 @@ $routes->setAutoRoute(true);
 $routes->get('/', 'Home::index');
 
 $routes->get('ressource/(:segment)', 'Home::viewRessource/$1');
+$routes->get('debug_db_connection', 'Home::debug_db_connection');
+
+$routes->get('admin', 'Admin::index');
+$routes->get('admin/ressources', 'AdminRessources::index');
+$routes->get('admin/ressources/new', 'AdminRessources::new');
+$routes->post('admin/ressources/create', 'AdminRessources::create');
+$routes->get('admin/ressources/edit/(:num)', 'AdminRessources::edit/$1');
+$routes->post('admin/ressources/update/(:num)', 'AdminRessources::update/$1');
+$routes->get('admin/ressources/delete/(:num)', 'AdminRessources::delete/$1');
 
 
 /*
